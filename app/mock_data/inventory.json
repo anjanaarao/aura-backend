@@ -1,0 +1,56 @@
+[
+  {
+    "product_id": "P001",
+    "name": "White Casual Sneakers",
+    "category": "Footwear",
+    "style": "Casual",
+    "stock_level": "Low",
+    "price": 2999,
+    "is_wishlist_item": true
+  },
+  {
+    "product_id": "P002",
+    "name": "Blue Denim Jacket",
+    "category": "Outerwear",
+    "style": "Casual",
+    "stock_level": "High",
+    "price": 3499,
+    "is_wishlist_item": false
+  },
+  {
+    "product_id": "P003",
+    "name": "Festive Kurta Set",
+    "category": "Ethnic",
+    "style": "Festive",
+    "stock_level": "Out",
+    "price": 4999,
+    "is_wishlist_item": true
+  },
+  {
+    "product_id": "P004",
+    "name": "Formal Black Blazer",
+    "category": "Formal",
+    "style": "Formal",
+    "stock_level": "Low",
+    "price": 6999,
+    "is_wishlist_item": false
+  },
+  {
+    "product_id": "P005",
+    "name": "Comfort Cotton T-Shirt",
+    "category": "Topwear",
+    "style": "Casual",
+    "stock_level": "High",
+    "price": 999,
+    "is_wishlist_item": false
+  },
+  {
+    "product_id": "P006",
+    "name": "Festive Saree",
+    "category": "Ethnic",
+    "style": "Festive",
+    "stock_level": "Low",
+    "price": 8999,
+    "is_wishlist_item": false
+  }
+]

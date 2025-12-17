@@ -1,0 +1,31 @@
+[
+    {
+      "user_id": "U001",
+      "name": "Anushka",
+      "loyalty_tier": "Gold",
+      "preferred_style": "Casual",
+      "last_active_days": 1
+    },
+    {
+      "user_id": "U002",
+      "name": "Riya",
+      "loyalty_tier": "Silver",
+      "preferred_style": "Ethnic",
+      "last_active_days": 15
+    },
+    {
+      "user_id": "U003",
+      "name": "Aman",
+      "loyalty_tier": "Platinum",
+      "preferred_style": "Formal",
+      "last_active_days": 3
+    },
+    {
+      "user_id": "U004",
+      "name": "Guest",
+      "loyalty_tier": "None",
+      "preferred_style": null,
+      "last_active_days": 0
+    }
+  ]
+  

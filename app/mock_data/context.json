@@ -1,0 +1,15 @@
+[
+    {
+      "context_id": "C001",
+      "time_of_day": "Evening",
+      "channel": "InStore",
+      "weather": "Pleasant"
+    },
+    {
+      "context_id": "C002",
+      "time_of_day": "Night",
+      "channel": "Online",
+      "weather": "Rainy"
+    }
+  ]
+  

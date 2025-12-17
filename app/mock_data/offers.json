@@ -1,0 +1,30 @@
+[
+  {
+    "user_id": "U001",
+    "coupon_code": "AURA20",
+    "discount": 20,
+    "expires_in_hours": 3,
+    "eligible": true
+  },
+  {
+    "user_id": "U002",
+    "coupon_code": "AURA10",
+    "discount": 10,
+    "expires_in_hours": 48,
+    "eligible": true
+  },
+  {
+    "user_id": "U003",
+    "coupon_code": "VIP30",
+    "discount": 30,
+    "expires_in_hours": 1,
+    "eligible": true
+  },
+  {
+    "user_id": "U004",
+    "coupon_code": null,
+    "discount": 0,
+    "expires_in_hours": null,
+    "eligible": false
+  }
+]
